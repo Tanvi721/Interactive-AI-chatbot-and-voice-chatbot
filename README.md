@@ -54,7 +54,9 @@ Speak into the microphone 🎙️
 
 Bot will reply with both text + voice output 🔊
 
-# 📂 Project Structure project/ │── data/ # Datasets for training
+# 📂 Project Structure 
+project/ 
+│── data/ # Datasets for training
 │── models/ # Trained models
 │── src/ # Chatbot & voice code
 │── outputs/ # Logs / responses
